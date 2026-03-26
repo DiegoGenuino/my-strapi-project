@@ -1,0 +1,30 @@
+{
+  "collectionName": "components_talent_project_links",
+  "info": {
+    "displayName": "Project Link",
+    "description": "External links related to the featured project"
+  },
+  "options": {},
+  "attributes": {
+    "label": {
+      "type": "string",
+      "required": true,
+      "maxLength": 80
+    },
+    "url": {
+      "type": "string",
+      "required": true
+    },
+    "type": {
+      "type": "enumeration",
+      "enum": [
+        "BEHANCE",
+        "SITE",
+        "VIDEO",
+        "DRIVE",
+        "OUTRO"
+      ],
+      "default": "OUTRO"
+    }
+  }
+}

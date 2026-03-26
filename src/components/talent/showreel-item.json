@@ -1,0 +1,37 @@
+{
+  "collectionName": "components_talent_showreel_items",
+  "info": {
+    "displayName": "Showreel Item",
+    "description": "Showreel card entry"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "subtitle": {
+      "type": "string"
+    },
+    "description": {
+      "type": "text"
+    },
+    "type": {
+      "type": "enumeration",
+      "enum": [
+        "IMAGE",
+        "RENDER_3D",
+        "CONCEPT",
+        "BREAKDOWN"
+      ],
+      "default": "IMAGE"
+    },
+    "thumbnail": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    }
+  }
+}

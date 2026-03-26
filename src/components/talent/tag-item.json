@@ -1,0 +1,14 @@
+{
+  "collectionName": "components_talent_tag_items",
+  "info": {
+    "displayName": "Tag Item",
+    "description": "Simple label item for repeatable tag lists"
+  },
+  "options": {},
+  "attributes": {
+    "label": {
+      "type": "string",
+      "required": true
+    }
+  }
+}

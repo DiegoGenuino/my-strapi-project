@@ -3,6 +3,7 @@ import type { Core } from '@strapi/strapi';
 
 const config = ({ env }: Core.Config.Shared.ConfigParams): Core.Config.Database => {
   const client = env('DATABASE_CLIENT', 'sqlite');
+  const normalizedClient = client === 'postgresql' ? 'postgres' : client;
 
   const connections = {
     mysql: {
@@ -53,8 +54,8 @@ const config = ({ env }: Core.Config.Shared.ConfigParams): Core.Config.Database 
 
   return {
     connection: {
-      client,
-      ...connections[client],
+      client: normalizedClient,
+      ...connections[normalizedClient],
       acquireConnectionTimeout: env.int('DATABASE_CONNECTION_TIMEOUT', 60000),
     },
   };

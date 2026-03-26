@@ -1,0 +1,20 @@
+{
+  "collectionName": "components_talent_skill_levels",
+  "info": {
+    "displayName": "Skill Level",
+    "description": "Skill with proficiency level"
+  },
+  "options": {},
+  "attributes": {
+    "name": {
+      "type": "string",
+      "required": true
+    },
+    "level": {
+      "type": "integer",
+      "default": 0,
+      "min": 0,
+      "max": 100
+    }
+  }
+}

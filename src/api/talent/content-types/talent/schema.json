@@ -1,0 +1,114 @@
+{
+  "kind": "collectionType",
+  "collectionName": "talents",
+  "info": {
+    "singularName": "talent",
+    "pluralName": "talents",
+    "displayName": "Talent"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "Name": {
+      "type": "string",
+      "required": true
+    },
+    "slug": {
+      "type": "uid",
+      "targetField": "Name",
+      "required": true
+    },
+    "role": {
+      "type": "string",
+      "required": true
+    },
+    "location": {
+      "type": "string"
+    },
+    "memberSince": {
+      "type": "string"
+    },
+    "bio": {
+      "type": "text"
+    },
+    "photo": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "available": {
+      "type": "boolean",
+      "default": true
+    },
+    "statuss": {
+      "type": "enumeration",
+      "enum": [
+        "DISPONIVEL",
+        "EM_PROJETO",
+        "INDISPONIVEL"
+      ]
+    },
+    "seniority": {
+      "type": "enumeration",
+      "enum": [
+        "JUNIOR",
+        "PLENO",
+        "SENIOR",
+        "LEAD",
+        "DIRETOR",
+        "ESTAGIARIO"
+      ]
+    },
+    "seniorityRef": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::seniority.seniority"
+    },
+    "projectsCount": {
+      "type": "integer",
+      "default": 0
+    },
+    "softSkills": {
+      "type": "component",
+      "repeatable": true,
+      "component": "talent.tag-item"
+    },
+    "technologies": {
+      "type": "component",
+      "repeatable": true,
+      "component": "talent.tag-item"
+    },
+    "softwares": {
+      "type": "component",
+      "repeatable": true,
+      "component": "talent.tag-item"
+    },
+    "softwareRefs": {
+      "type": "relation",
+      "relation": "manyToMany",
+      "target": "api::software.software"
+    },
+    "technicalSkills": {
+      "type": "component",
+      "repeatable": true,
+      "component": "talent.skill-level"
+    },
+    "showreel": {
+      "type": "component",
+      "repeatable": true,
+      "component": "talent.showreel-item"
+    },
+    "featuredProject": {
+      "type": "component",
+      "repeatable": false,
+      "component": "talent.featured-project"
+    }
+  }
+}

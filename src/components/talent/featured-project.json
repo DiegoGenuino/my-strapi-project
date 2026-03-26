@@ -1,0 +1,72 @@
+{
+  "collectionName": "components_talent_featured_projects",
+  "info": {
+    "displayName": "Featured Project",
+    "description": "Highlighted project for a talent"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true,
+      "maxLength": 160
+    },
+    "slug": {
+      "type": "string"
+    },
+    "emoji": {
+      "type": "string"
+    },
+    "shortDescription": {
+      "type": "text"
+    },
+    "description": {
+      "type": "richtext"
+    },
+    "client": {
+      "type": "string",
+      "maxLength": 120
+    },
+    "segment": {
+      "type": "string",
+      "maxLength": 120
+    },
+    "timeline": {
+      "type": "string",
+      "maxLength": 80
+    },
+    "challenge": {
+      "type": "richtext"
+    },
+    "solution": {
+      "type": "richtext"
+    },
+    "results": {
+      "type": "richtext"
+    },
+    "thumbnail": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "gallery": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "links": {
+      "type": "component",
+      "repeatable": true,
+      "component": "talent.project-link"
+    },
+    "credits": {
+      "type": "component",
+      "repeatable": true,
+      "component": "talent.project-credit"
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "collectionName": "components_talent_project_credits",
+  "info": {
+    "displayName": "Project Credit",
+    "description": "People and roles credited on the project"
+  },
+  "options": {},
+  "attributes": {
+    "name": {
+      "type": "string",
+      "required": true,
+      "maxLength": 120
+    },
+    "role": {
+      "type": "string",
+      "required": true,
+      "maxLength": 120
+    }
+  }
+}
